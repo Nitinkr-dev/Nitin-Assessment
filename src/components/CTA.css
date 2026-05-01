@@ -1,0 +1,53 @@
+/* CTA styles */
+.cta {
+  padding: 0;
+  background: #ffffff;
+  color: white;
+}
+
+.cta-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 46px;
+  background:
+    linear-gradient(135deg, rgba(16, 24, 40, 0.96), rgba(15, 118, 110, 0.92)),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.08) 0 1px, transparent 1px 80px);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+.cta h2 {
+  margin-bottom: 12px;
+  color: #fff;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.cta p {
+  margin: 0;
+  font-size: 1.15rem;
+  max-width: 620px;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.cta .eyebrow {
+  color: #9ff3e7;
+}
+
+.cta .btn {
+  flex: 0 0 auto;
+  color: var(--ink);
+  border-color: #fff;
+}
+
+@media (max-width: 768px) {
+  .cta-panel {
+    display: grid;
+    padding: 30px;
+  }
+
+  .cta .btn {
+    width: 100%;
+  }
+}

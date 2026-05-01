@@ -1,0 +1,38 @@
+import './Navbar.css';
+
+function Navbar() {
+  return (
+    <nav className="navbar navbar-expand-lg sticky-top">
+      <div className="container">
+        <a className="navbar-brand" href="#hero">
+          <span className="brand-mark">MW</span>
+          <span>My Website</span>
+        </a>
+        <button
+          className="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNavbar"
+          aria-controls="mainNavbar"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span className="navbar-toggler-icon"></span>
+        </button>
+        <div className="collapse navbar-collapse" id="mainNavbar">
+          <ul className="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li className="nav-item"><a className="nav-link" href="#hero">Home</a></li>
+            <li className="nav-item"><a className="nav-link" href="#services">Services</a></li>
+            <li className="nav-item"><a className="nav-link" href="#products">Products</a></li>
+            <li className="nav-item"><a className="nav-link" href="#why-choose-us">Why Us</a></li>
+            <li className="nav-item"><a className="nav-link" href="#faq">FAQ</a></li>
+            <li className="nav-item"><a className="nav-link" href="#blog">Blog</a></li>
+            <li className="nav-item"><a className="nav-link nav-cta" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  );
+}
+
+export default Navbar;

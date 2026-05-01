@@ -1,0 +1,76 @@
+/* Map styles */
+.map {
+  background: linear-gradient(180deg, #f4f7f5 0%, #ffffff 100%);
+}
+
+.map-shell {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 28px;
+  align-items: stretch;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  box-shadow: var(--soft-shadow);
+}
+
+.map h2 {
+  margin-bottom: 18px;
+  color: var(--ink);
+}
+
+.map .ratio {
+  height: clamp(320px, 42vw, 520px);
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+
+.map iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: block;
+  border: none;
+  border-radius: inherit;
+}
+
+.map .map-content {
+  padding: 34px 24px;
+}
+
+.map p {
+  margin: 0;
+  max-width: 360px;
+  color: #334155;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .map-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .map .ratio {
+    height: 360px;
+  }
+}
+
+@media (max-width: 576px) {
+  .map-shell {
+    gap: 18px;
+    padding: 12px;
+    border-radius: 16px;
+  }
+
+  .map .map-content {
+    padding: 18px 10px 4px;
+  }
+
+  .map .ratio {
+    height: 72vw;
+    min-height: 260px;
+    max-height: 360px;
+    border-radius: 12px;
+  }
+}

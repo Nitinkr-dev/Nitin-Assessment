@@ -1,0 +1,13 @@
+/* App container */
+.App {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  min-width: 320px;
+}
+
+::selection {
+  background: rgba(15, 118, 110, 0.2);
+}
